@@ -6,7 +6,7 @@ If you have a parameter that may or may not have a corresponding column in a spr
 
 Imagine we have this class:
 
-```
+```csharp
 public class OptionalParametersTestClass
     {
         public string Name { get; set; }
@@ -14,7 +14,7 @@ public class OptionalParametersTestClass
         public decimal Fee2 { get; set; }
         public decimal Fee3 { get; set; }
     }
-```csharp
+```
 
 And we want to map this class onto spreadsheets that:
 
