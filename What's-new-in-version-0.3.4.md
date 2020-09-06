@@ -8,12 +8,12 @@ Imagine we have this class:
 
 ```csharp
 public class OptionalParametersTestClass
-    {
-        public string Name { get; set; }
-        public decimal Fee1 { get; set; }
-        public decimal Fee2 { get; set; }
-        public decimal Fee3 { get; set; }
-    }
+{
+    public string Name { get; set; }
+    public decimal Fee1 { get; set; }
+    public decimal Fee2 { get; set; }
+    public decimal Fee3 { get; set; }
+}
 ```
 
 And we want to map this class onto spreadsheets that:
@@ -26,9 +26,9 @@ We could configure ExcelToEnumerable to read the spreadsheets like this:
 
 ```csharp
 var results = "PATH/TO/MY/SPREADSHEET".ExcelToEnumerable<OptionalParametersTestClass>(x => x
-                .IgnoreColumsWithoutMatchingProperties()
-                .Property(y => y.Fee1).Optional()
-                .Property(y => y.Fee2).Optional()
-                .Property(y => y.Fee3).Optional()
-            );
+    .IgnoreColumsWithoutMatchingProperties()
+    .Property(y => y.Fee1).Optional()
+    .Property(y => y.Fee2).Optional()
+    .Property(y => y.Fee3).Optional()
+);
 ```
