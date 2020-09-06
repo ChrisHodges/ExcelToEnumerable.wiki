@@ -16,11 +16,11 @@ public class OptionalParametersTestClass
 }
 ```
 
-And we want to map this class onto spreadsheets that:
+..and we want to map this class onto spreadsheets that:
 
-* Will always contain a 'Name' column
-* May or may not contain 'Fee1', 'Fee2' or 'Fee3' columns
-* Could contain any number of other columns that we're happy to ignore
+* will always contain a 'Name' column
+* may or may not contain 'Fee1', 'Fee2' or 'Fee3' columns
+* could contain any number of other columns that we're happy to ignore
 
 We could configure ExcelToEnumerable to read the spreadsheets like this:
 
