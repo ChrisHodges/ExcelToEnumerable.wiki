@@ -1,0 +1,1 @@
+`IExcelToEnumerbaleOptions -> UniqueFields` has been renamed `UniqueProperties`
