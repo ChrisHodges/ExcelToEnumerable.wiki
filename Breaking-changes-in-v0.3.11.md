@@ -1,2 +1,3 @@
-`IExcelToEnumerbaleOptions -> UniqueFields` has been renamed `UniqueProperties`
-The typo in `IExcelToEnumerbaleOptions -> OnReadingerHeaderRowAction` has been corrected to `OnReadingHeaderRowAction`
+`IExcelToEnumerableOptions -> UniqueFields` has been renamed `UniqueProperties`
+The typo in `IExcelToEnumerableOptions -> OnReadingerHeaderRowAction` has been corrected to `OnReadingHeaderRowAction`
+`IExcelToEnumerableOptions -> SkippedFields` has been renamed `UnmappedProperties`
